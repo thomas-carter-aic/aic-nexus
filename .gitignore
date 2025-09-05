@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+.terraform/
+.venv/
+__pycache__/
+*.pyc
